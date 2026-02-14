@@ -1,0 +1,33 @@
+{
+  "name": "copilot-quest",
+  "version": "1.0.0",
+  "description": "An AI-powered text adventure game where GitHub Copilot CLI is your Game Master",
+  "main": "dist/index.js",
+  "bin": {
+    "copilot-quest": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.tsx",
+    "dev": "tsx watch src/index.tsx"
+  },
+  "keywords": ["copilot", "cli", "game", "text-adventure", "ai"],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.6.2",
+    "cli-spinners": "^3.4.0",
+    "figlet": "^1.10.0",
+    "ink": "^6.7.0",
+    "react": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.7.0",
+    "@types/node": "^25.2.3",
+    "@types/react": "^19.2.14",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
