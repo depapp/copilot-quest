@@ -6,10 +6,15 @@
   "bin": {
     "copilot-quest": "dist/index.js"
   },
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc",
     "start": "tsx src/index.tsx",
-    "dev": "tsx watch src/index.tsx"
+    "dev": "tsx watch src/index.tsx",
+    "prepublishOnly": "npm run build"
   },
   "keywords": ["copilot", "cli", "game", "text-adventure", "ai"],
   "author": "",

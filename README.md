@@ -40,6 +40,21 @@ Copilot Quest is a terminal-based text adventure game where **GitHub Copilot CLI
 
 ## Installation
 
+### Quick Play (no install needed)
+
+```bash
+npx copilot-quest
+```
+
+### Install Globally
+
+```bash
+npm install -g copilot-quest
+copilot-quest
+```
+
+### From Source
+
 ```bash
 # Clone the repository
 git clone https://github.com/YOUR_USERNAME/copilot-quest.git
